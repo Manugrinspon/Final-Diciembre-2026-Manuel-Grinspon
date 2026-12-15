@@ -1,0 +1,19 @@
+{
+  "name": "final-diciembre-2026-manuel-grinspon",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "dev": "node --env-file=.env --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.7.1",
+    "zod": "^3.23.8"
+  }
+  
+}
